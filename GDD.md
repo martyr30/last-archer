@@ -26,3 +26,4 @@ Enemies spawn from outside the screen borders and move towards the center.
 - **Collision & Rules:**
   - Arrow hits Enemy -> Enemy destroyed, Score +1.
   - Enemy hits Player -> Game Over.
+  - Game Over Screen -> Press Enter to Restart.
